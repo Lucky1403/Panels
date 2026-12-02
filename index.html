@@ -79,24 +79,24 @@
         .bg-destructive { color: var(--destructive-foreground, var(--primary-foreground)); }
       }
       :root {
-        --background: #0B081A;
-        --foreground: #E2E0FF;
+        --background: #080716;
+        --foreground: #F8FAFC;
         --primary: #8B5CF6;
         --primary-foreground: #0F0F0F;
-        --secondary: #1F1A3A;
-        --secondary-foreground: #D1C7FF;
-        --tertiary: #D946EF;
-        --muted: #161230;
-        --muted-foreground: #8A82C0;
-        --accent: #A78BFA;
-        --accent-foreground: #35324A;
-        --card: #130E26;
-        --card-foreground: #F5F3FF;
+        --secondary: #4C1D95;
+        --secondary-foreground: #F5F3FF;
+        --tertiary: #10B981;
+        --muted: #1B183A;
+        --muted-foreground: #94A3B8;
+        --accent: #C084FC;
+        --accent-foreground: #363739;
+        --card: #12102B;
+        --card-foreground: #F1F5F9;
         --destructive: #EF4444;
-        --border: #2E2254;
-        --input: #1F1A3A;
-        --ring: #8B5CF6;
-        --radius: 0.75rem;
+        --border: #2E2A5C;
+        --input: #1D1B3D;
+        --ring: #A78BFA;
+        --radius: 1rem;
         --font-sans: Inter, sans-serif;
         --font-heading: Rajdhani, sans-serif;
         --font-mono: JetBrains Mono, monospace;
@@ -105,12 +105,12 @@
         --shadow-blur: 30;
         --shadow-spread: -8;
         --shadow-color: rgba(15, 23, 42, 0.12);
-        --tertiary-foreground: #232138;
-        --destructive-foreground: #1C1A30;
-        --primary-text: #8C5DF8;
-        --secondary-text: #7C789F;
-        --tertiary-text: #D946EF;
-        --accent-text: #A78BFA;
+        --tertiary-foreground: #383A3C;
+        --destructive-foreground: #1B1C1E;
+        --primary-text: #8D5FF9;
+        --secondary-text: #8A67E1;
+        --tertiary-text: #10B981;
+        --accent-text: #C084FC;
         --destructive-text: #EF4444;
         }
     </style>
@@ -167,156 +167,91 @@ h1, h2, h3, h4, h5, h6,
 code, pre, kbd, samp,
 .font-mono { font-family: var(--font-mono, inherit); }
 </style></head>
-  <body class=""><div id="uxm-1" class="min-h-screen w-full bg-background text-foreground flex flex-col justify-center items-center p-8 font-sans selection:bg-primary selection:text-primary-foreground">
-  <div class="w-full max-w-5xl bg-card/90 border border-primary/30 rounded-2xl shadow-2xl backdrop-blur-md overflow-hidden relative flex flex-col">
-    <div class="h-1.5 bg-gradient-to-r from-primary via-tertiary to-accent w-full opacity-80"></div>
+  <body class=""><div id="uxm-1" class="min-h-screen w-full bg-background flex flex-col relative items-center justify-center p-4 md:p-8 overflow-hidden font-sans">
+  <!-- Immersive VR background glow effects -->
+  <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/10 rounded-full blur-[120px] pointer-events-none"></div>
+  
+  <!-- Subtle futuristic digital grid overlay -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] bg-[size:24px_24px] opacity-10 pointer-events-none"></div>
+
+  <!-- Standalone Unity World Space Canvas Panel -->
+  <div class="relative max-w-3xl w-full bg-card/90 border border-border/80 rounded-2xl shadow-[0_0_60px_var(--primary)] backdrop-blur-xl overflow-hidden p-8 md:p-12 flex flex-col items-center">
     
-    <div class="px-8 py-5 border-b border-border flex items-center justify-center bg-muted/40">
-      <h1 class="text-2xl font-heading font-bold tracking-wide text-foreground uppercase text-center">
-        Traffic Sign Information
-      </h1>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 p-8 flex-1">
-      <div class="lg:col-span-5 flex flex-col items-center justify-between bg-secondary/30 border border-border/50 rounded-xl p-6 relative">
-        <div class="absolute top-2 left-2 w-3 h-3 border-t-2 border-l-2 border-primary/40"></div>
-        <div class="absolute top-2 right-2 w-3 h-3 border-t-2 border-r-2 border-primary/40"></div>
-        <div class="absolute bottom-2 left-2 w-3 h-3 border-b-2 border-l-2 border-primary/40"></div>
-        <div class="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-primary/40"></div>
-
-        <div class="my-auto py-6 flex flex-col items-center justify-center">
-          <div class="relative group">
-            <div class="absolute inset-0 bg-primary/10 rounded-full blur-xl group-hover:bg-primary/20 transition-all duration-500"></div>
-            
-            <img id="sign-graphic" src="https://uxmagic.blob.core.windows.net/public/agent-images/sign-img-1796119515320-zrv1je5pybp.png" alt="Holographic speed limit 50 sign" class="w-48 h-48 object-contain relative z-10 transition-transform duration-500 transform hover:scale-105" width="1024" height="1024">
-          </div>
-
-          <div class="mt-6 text-center">
-            <h2 id="sign-title" class="text-2xl font-heading font-bold text-foreground tracking-wide uppercase">
-              MAXIMUM SPEED LIMIT: 50
-            </h2>
-          </div>
-        </div>
+    <!-- 1. Completion Header -->
+    <div class="text-center flex flex-col items-center mb-8">
+      <!-- Outer glowing badge -->
+      <div class="w-20 h-20 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mb-4 shadow-[0_0_20px_var(--primary)]">
+        <iconify-icon icon="lucide:circle-check" class="text-4xl text-accent drop-shadow-[0_0_8px_var(--accent)]"></iconify-icon>
       </div>
-
-      <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
-        <div class="space-y-4">
-          <div class="bg-secondary/40 border-l-4 border-primary rounded-r-xl p-5 transition-all hover:bg-secondary/60">
-            <div class="flex items-center gap-2 mb-2">
-              <iconify-icon icon="lucide:info" class="text-primary text-lg"></iconify-icon>
-              <h3 class="text-sm font-heading font-bold tracking-widest text-secondary-foreground uppercase">
-                Meaning
-              </h3>
-            </div>
-            <p id="sign-meaning" class="text-foreground/90 text-sm leading-relaxed">
-              Restricts vehicle speed to a maximum of 50 km/h. Mandatory enforcement zone.
-            </p>
-          </div>
-
-          <div class="bg-secondary/40 border-l-4 border-tertiary rounded-r-xl p-5 transition-all hover:bg-secondary/60">
-            <div class="flex items-center gap-2 mb-2">
-              <iconify-icon icon="lucide:shield" class="text-tertiary text-lg"></iconify-icon>
-              <h3 class="text-sm font-heading font-bold tracking-widest text-tertiary uppercase">
-                Purpose
-              </h3>
-            </div>
-            <p id="sign-purpose" class="text-foreground/90 text-sm leading-relaxed">
-              Prevents high-speed collisions in high-density simulator test tracks.
-            </p>
-          </div>
-
-          <div class="bg-secondary/40 border-l-4 border-accent rounded-r-xl p-5 transition-all hover:bg-secondary/60">
-            <div class="flex items-center gap-2 mb-2">
-              <iconify-icon icon="lucide:zap" class="text-accent text-lg"></iconify-icon>
-              <h3 class="text-sm font-heading font-bold tracking-widest text-accent uppercase">
-                Driver Action
-              </h3>
-            </div>
-            <p id="sign-action" class="text-foreground/90 text-sm leading-relaxed font-medium">
-              Release accelerator immediately and maintain speed below 50 km/h.
-            </p>
-          </div>
-        </div>
-
-        <div class="bg-primary/5 border border-primary/20 rounded-xl p-4 flex items-center justify-between gap-4">
-          <div class="flex items-center gap-3">
-            <div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-              <iconify-icon icon="lucide:circle-check" class="text-lg"></iconify-icon>
-            </div>
-            <div>
-              <p class="text-xs font-semibold text-foreground">TRAINING GOAL</p>
-              <p class="text-xs text-muted-foreground">Understand the sign and continue driving.</p>
-            </div>
-          </div>
-          
-          <button type="button" class="bg-tertiary text-tertiary-foreground border border-tertiary rounded-lg px-4 py-2.5 flex items-center gap-2 text-xs font-mono font-bold tracking-wider shadow-lg transition-all hover:scale-105 hover:bg-primary hover:text-primary-foreground focus:outline-none focus:ring-2 focus:ring-ring">
-            <span>PROCEED</span>
-            <iconify-icon icon="lucide:arrow-right" class="text-base animate-bounce-horizontal"></iconify-icon>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    function switchSign(type) {
-      const btn1 = document.getElementById('btn-sign-1');
-      const btn2 = document.getElementById('btn-sign-2');
       
-      const category = document.getElementById('sign-category');
-      const progress = document.getElementById('sign-progress');
-      const graphic = document.getElementById('sign-graphic');
-      const title = document.getElementById('sign-title');
-      const meaning = document.getElementById('sign-meaning');
-      const purpose = document.getElementById('sign-purpose');
-      const action = document.getElementById('sign-action');
-      const assetPath = document.getElementById('sign-asset-path');
+      <h1 class="font-heading text-3xl md:text-4xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-foreground via-accent to-foreground uppercase text-primary-foreground">
+        Learning Module Completed
+      </h1>
+      <p class="text-muted-foreground text-sm md:text-base max-w-lg mt-2 text-balance leading-relaxed">
+        Congratulations! You have completed the Traffic Sign Learning Course.
+      </p>
+    </div>
 
-      if (type === 'speed') {
-        // Active button styles
-        btn1.className = "px-3 py-1.5 rounded text-xs font-mono font-bold transition-all bg-primary text-foreground border border-primary/30";
-        btn2.className = "px-3 py-1.5 rounded text-xs font-mono font-bold transition-all text-muted-foreground hover:text-foreground";
-        
-        // Mandatory data
-        category.textContent = "MANDATORY";
-        category.className = "px-3 py-1 rounded bg-primary/15 text-primary text-xs font-heading font-bold tracking-widest uppercase border border-primary/20";
-        progress.textContent = "SIGN 05 / 45";
-        graphic.src = "https://uxmagic.blob.core.windows.net/public/agent-images/sign-img-1796119515320-zrv1je5pybp.png";
-        graphic.alt = "Holographic speed limit 50 sign";
-        title.textContent = "MAXIMUM SPEED LIMIT: 50";
-        meaning.textContent = "Restricts vehicle speed to a maximum of 50 km/h. Mandatory enforcement zone.";
-        purpose.textContent = "Prevents high-speed collisions in high-density simulator test tracks.";
-        action.textContent = "Release accelerator immediately and maintain speed below 50 km/h.";
-        assetPath.textContent = "SO_TrafficSign_Speed50.asset";
-      } else {
-        // Active button styles
-        btn2.className = "px-3 py-1.5 rounded text-xs font-mono font-bold transition-all bg-primary text-foreground border border-primary/30";
-        btn1.className = "px-3 py-1.5 rounded text-xs font-mono font-bold transition-all text-muted-foreground hover:text-foreground";
-        
-        // Cautionary data
-        category.textContent = "CAUTIONARY";
-        category.className = "px-3 py-1 rounded bg-tertiary/15 text-tertiary text-xs font-heading font-bold tracking-widest uppercase border border-tertiary/20";
-        progress.textContent = "SIGN 12 / 45";
-        
-        // Use a generic caution icon or dynamic shape
-        graphic.src = "https://images.unsplash.com/photo-1597200381847-30ec200eeb9a?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=80";
-        graphic.alt = "Holographic warning sign";
-        title.textContent = "HAZARDOUS CURVE AHEAD";
-        meaning.textContent = "Indicates a sharp right-hand bend with reduced traction ahead.";
-        purpose.textContent = "Warns driver of mechanical stress risks and potential rollover hazards.";
-        action.textContent = "Decline velocity, shift down gears, and prepare for high lateral G-force.";
-        assetPath.textContent = "SO_TrafficSign_CurveRight.asset";
-      }
-    }
-  </script>
+    <!-- 2. Learning Summary (Text and Numbers Only) -->
+    <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+      <!-- Total Covered Card (Span 3 highlight) -->
+      <div class="md:col-span-3 bg-muted/50 border border-border/60 rounded-xl p-6 flex flex-col md:flex-row justify-between items-center gap-4 relative overflow-hidden">
+        <div class="absolute -right-8 -bottom-8 w-24 h-24 bg-primary/5 rounded-full blur-xl pointer-events-none"></div>
+        <div class="text-center md:text-left">
+          <p class="text-[11px] font-mono tracking-widest text-accent uppercase">Overall Progress</p>
+          <h3 class="font-heading text-xl font-semibold text-foreground mt-1">Total Traffic Signs Covered</h3>
+        </div>
+        <div class="flex items-baseline gap-1">
+          <span class="text-5xl font-heading font-extrabold text-primary drop-shadow-[0_0_10px_var(--primary)]">45</span>
+          <span class="text-xs text-muted-foreground font-mono">/ 45</span>
+        </div>
+      </div>
 
-  <style>
-    @keyframes bounceHorizontal {
-      0%, 100% { transform: translateX(0); }
-      50% { transform: translateX(4px); }
-    }
-    .animate-bounce-horizontal {
-      animation: bounceHorizontal 1s infinite;
-    }
-  </style>
+      <!-- Categories -->
+      <div class="bg-muted/30 border border-border/40 rounded-xl p-4 flex flex-col items-center text-center">
+        <span class="text-[10px] font-mono tracking-widest text-muted-foreground uppercase mb-1">Mandatory</span>
+        <span class="text-3xl font-heading font-bold text-foreground">15</span>
+        <span class="text-[10px] text-foreground/60 mt-1">Signs Explored</span>
+      </div>
+
+      <div class="bg-muted/30 border border-border/40 rounded-xl p-4 flex flex-col items-center text-center">
+        <span class="text-[10px] font-mono tracking-widest text-muted-foreground uppercase mb-1">Cautionary</span>
+        <span class="text-3xl font-heading font-bold text-foreground">20</span>
+        <span class="text-[10px] text-foreground/60 mt-1">Signs Explored</span>
+      </div>
+
+      <div class="bg-muted/30 border border-border/40 rounded-xl p-4 flex flex-col items-center text-center">
+        <span class="text-[10px] font-mono tracking-widest text-muted-foreground uppercase mb-1">Informatory</span>
+        <span class="text-3xl font-heading font-bold text-foreground">10</span>
+        <span class="text-[10px] text-foreground/60 mt-1">Signs Explored</span>
+      </div>
+    </div>
+
+    <!-- 3. Closing Message -->
+    <div class="w-full bg-muted/20 border border-border/30 rounded-xl p-5 mb-8 text-center relative overflow-hidden">
+      <div class="absolute left-0 top-0 bottom-0 w-1 bg-accent"></div>
+      <p class="text-foreground text-sm md:text-base font-medium leading-relaxed">
+        You have successfully explored the essential traffic signs used on Indian roads.
+      </p>
+      <div class="flex items-center justify-center gap-2 mt-2 text-xs text-muted-foreground">
+        <iconify-icon icon="lucide:shield" class="text-accent text-sm"></iconify-icon>
+        <span>Always observe traffic signs and follow road safety rules.</span>
+      </div>
+    </div>
+
+    <!-- 4. Action Button -->
+    <div class="w-full flex justify-center items-center mt-2">
+      <button class="w-full sm:w-auto min-w-[200px] bg-primary hover:bg-primary/90 text-primary-foreground px-6 py-3 rounded-lg font-heading font-bold tracking-widest transition-all duration-200 flex items-center justify-center gap-2 text-sm uppercase shadow-[0_0_20px_var(--primary)] hover:shadow-[0_0_30px_var(--primary)]">
+        <iconify-icon icon="lucide:log-out"></iconify-icon>
+        Exit Module
+      </button>
+    </div>
+
+    <!-- Corner Sci-fi Brackets / Accents -->
+    <div class="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-primary/40 pointer-events-none"></div>
+    <div class="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-primary/40 pointer-events-none"></div>
+    <div class="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-primary/40 pointer-events-none"></div>
+    <div class="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-primary/40 pointer-events-none"></div>
+  </div>
 </div></body></html>
